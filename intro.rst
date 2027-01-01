@@ -118,10 +118,10 @@ addressing the terminology challenge.
 .. admonition:: Further Reading
 
    `Aether: 5G-Connected Edge Cloud
-   <https://opennetworking.org/aether/>`__.
+   <https://aetherproject.org/>`__.
 
    `Aether Documentation
-   <https://docs.aetherproject.org/master/index.html>`__.
+   <https://docs.aetherproject.org/index.html>`__.
 
 1.1 Terminology
 ---------------
